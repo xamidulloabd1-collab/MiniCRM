@@ -1,0 +1,158 @@
+{
+  "common": {
+    "appName": "MiniCRM",
+    "slogan": "Biznesingiz nazorat ostida.",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "delete": "O'chirish",
+    "edit": "Tahrirlash",
+    "create": "Yaratish",
+    "search": "Qidirish",
+    "filter": "Filtrlash",
+    "export": "Eksport",
+    "import": "Import",
+    "loading": "Yuklanmoqda...",
+    "noData": "Ma'lumot yo'q",
+    "actions": "Amallar"
+  },
+  "nav": {
+    "dashboard": "Bosh sahifa",
+    "customers": "Mijozlar",
+    "companies": "Kompaniyalar",
+    "leads": "Leadlar",
+    "deals": "Bitimlar",
+    "pipeline": "Sotuv voronkasi",
+    "orders": "Buyurtmalar",
+    "products": "Mahsulotlar",
+    "services": "Xizmatlar",
+    "tasks": "Vazifalar",
+    "calendar": "Kalendar",
+    "team": "Xodimlar",
+    "communications": "Aloqa tarixi",
+    "activity": "Faoliyat",
+    "analytics": "Statistika",
+    "reports": "Hisobotlar",
+    "settings": "Sozlamalar",
+    "notifications": "Bildirishnomalar"
+  },
+  "dashboard": {
+    "title": "Bosh sahifa",
+    "totalCustomers": "Jami mijozlar",
+    "newCustomers": "Yangi mijozlar",
+    "activeLeads": "Faol leadlar",
+    "qualifiedLeads": "Saralangan leadlar",
+    "openDeals": "Ochiq bitimlar",
+    "wonDeals": "Yutilgan bitimlar",
+    "lostDeals": "Yo'qotilgan bitimlar",
+    "pipelineValue": "Voronka qiymati",
+    "weightedPipeline": "Vaznli voronka qiymati",
+    "completedRevenue": "Yakunlangan buyurtma summasi",
+    "recordedPayments": "Qayd etilgan to'lovlar",
+    "outstanding": "Qarzdorlik",
+    "pendingOrders": "Kutilayotgan buyurtmalar",
+    "overdueTasks": "Muddati o'tgan vazifalar",
+    "upcomingMeetings": "Kelayotgan uchrashuvlar",
+    "recentActivity": "So'nggi faoliyat",
+    "quickActions": "Tezkor amallar"
+  },
+  "auth": {
+    "getStarted": "Bepul boshlash",
+    "viewDemo": "Demo ko'rish"
+  },
+  "landing": {
+    "heroTitle": "Biznesingizni bitta platformadan boshqaring.",
+    "heroDescription": "Mijozlar, sotuvlar, buyurtmalar va jamoangiz faoliyatini zamonaviy CRM tizimida birlashtiring.",
+    "getStarted": "Bepul boshlash",
+    "viewDemo": "Demo ko'rish",
+    "pricing": "Narxlar",
+    "featuresTitle": "Barchasi bir joyda",
+    "footer": "Barcha huquqlar himoyalangan.",
+    "features": {
+      "customers": {
+        "title": "Mijozlar boshqaruvi",
+        "description": "Mijoz ma'lumotlarini, aloqa tarixini va segmentlarni boshqaring."
+      },
+      "leads": {
+        "title": "Lead boshqaruvi",
+        "description": "Potensial mijozlarni qayd eting va ularni bitimlarga aylantiring."
+      },
+      "pipeline": {
+        "title": "Sotuv voronkasi",
+        "description": "Kanban uslubidagi vizual sotuv jarayoni."
+      },
+      "orders": {
+        "title": "Buyurtmalar",
+        "description": "Buyurtma yarating, to'lov qayd eting, qarzdorlikni kuzating."
+      },
+      "tasks": {
+        "title": "Vazifalar va kalendar",
+        "description": "Vazifalarni tayinlang va uchrashuvlarni rejalashtiring."
+      },
+      "analytics": {
+        "title": "Statistika",
+        "description": "Haqiqiy ma'lumotlarga asoslangan biznes tahlili."
+      }
+    }
+  },
+  "customers": {
+    "title": "Mijozlar",
+    "newCustomer": "Yangi mijoz",
+    "editCustomer": "Mijozni tahrirlash",
+    "name": "Ism",
+    "phone": "Telefon",
+    "email": "Email",
+    "status": "Holat",
+    "source": "Manba",
+    "firstName": "Ism",
+    "lastName": "Familiya",
+    "sourcePlaceholder": "Instagram, Telegram...",
+    "jobTitle": "Lavozim",
+    "address": "Manzil",
+    "notes": "Izohlar",
+    "actions": "Amallar",
+    "statusNew": "Yangi",
+    "statusActive": "Faol",
+    "statusReturning": "Qaytgan",
+    "statusInactive": "Nofaol",
+    "statusArchived": "Arxivlangan",
+    "allStatuses": "Barcha holatlar",
+    "searchPlaceholder": "Qidirish...",
+    "contactInfo": "Aloqa ma'lumotlari",
+    "additional": "Qo'shimcha",
+    "createdAt": "Yaratilgan",
+    "noData": "Ma'lumot yo'q",
+    "confirmArchive": "Arxivlashni tasdiqlaysizmi?",
+    "archived": "Arxivlandi",
+    "created": "Mijoz yaratildi",
+    "updated": "Mijoz yangilandi",
+    "notFound": "Mijoz topilmadi",
+    "validationFirstName": "Ism majburiy",
+    "validationEmail": "Email noto'g'ri",
+    "validationPhone": "Telefon noto'g'ri"
+  },
+  "companies": {
+    "title": "Kompaniyalar",
+    "newCompany": "Yangi kompaniya",
+    "editCompany": "Kompaniyani tahrirlash",
+    "name": "Nomi",
+    "industry": "Soha",
+    "size": "Hajmi",
+    "phone": "Telefon",
+    "email": "Email",
+    "website": "Veb-sayt",
+    "address": "Manzil",
+    "description": "Tavsif",
+    "actions": "Amallar",
+    "searchPlaceholder": "Qidirish...",
+    "noData": "Ma'lumot yo'q",
+    "confirmArchive": "Arxivlashni tasdiqlaysizmi?",
+    "archived": "Arxivlandi",
+    "created": "Kompaniya yaratildi",
+    "updated": "Kompaniya yangilandi",
+    "notFound": "Kompaniya topilmadi",
+    "validationName": "Nom majburiy",
+    "validationEmail": "Email noto'g'ri",
+    "validationPhone": "Telefon noto'g'ri",
+    "validationWebsite": "Veb-sayt formati noto'g'ri"
+  }
+}

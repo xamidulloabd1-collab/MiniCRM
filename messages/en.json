@@ -1,0 +1,158 @@
+{
+  "common": {
+    "appName": "MiniCRM",
+    "slogan": "Your business under control.",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "import": "Import",
+    "loading": "Loading...",
+    "noData": "No data",
+    "actions": "Actions"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "customers": "Customers",
+    "companies": "Companies",
+    "leads": "Leads",
+    "deals": "Deals",
+    "pipeline": "Sales Pipeline",
+    "orders": "Orders",
+    "products": "Products",
+    "services": "Services",
+    "tasks": "Tasks",
+    "calendar": "Calendar",
+    "team": "Team",
+    "communications": "Communications",
+    "activity": "Activity",
+    "analytics": "Analytics",
+    "reports": "Reports",
+    "settings": "Settings",
+    "notifications": "Notifications"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalCustomers": "Total Customers",
+    "newCustomers": "New Customers",
+    "activeLeads": "Active Leads",
+    "qualifiedLeads": "Qualified Leads",
+    "openDeals": "Open Deals",
+    "wonDeals": "Won Deals",
+    "lostDeals": "Lost Deals",
+    "pipelineValue": "Pipeline Value",
+    "weightedPipeline": "Weighted Pipeline",
+    "completedRevenue": "Completed Revenue",
+    "recordedPayments": "Recorded Payments",
+    "outstanding": "Outstanding",
+    "pendingOrders": "Pending Orders",
+    "overdueTasks": "Overdue Tasks",
+    "upcomingMeetings": "Upcoming Meetings",
+    "recentActivity": "Recent Activity",
+    "quickActions": "Quick Actions"
+  },
+  "auth": {
+    "getStarted": "Start Free",
+    "viewDemo": "View Demo"
+  },
+  "landing": {
+    "heroTitle": "Manage your business from one platform.",
+    "heroDescription": "Unite customers, sales, orders and your team in a modern CRM system.",
+    "getStarted": "Start Free",
+    "viewDemo": "View Demo",
+    "pricing": "Pricing",
+    "featuresTitle": "Everything in one place",
+    "footer": "All rights reserved.",
+    "features": {
+      "customers": {
+        "title": "Customer Management",
+        "description": "Manage customer data, communication history and segments."
+      },
+      "leads": {
+        "title": "Lead Management",
+        "description": "Record potential customers and convert them into deals."
+      },
+      "pipeline": {
+        "title": "Sales Pipeline",
+        "description": "Visual Kanban-style sales process."
+      },
+      "orders": {
+        "title": "Orders",
+        "description": "Create orders, record payments, track outstanding balances."
+      },
+      "tasks": {
+        "title": "Tasks & Calendar",
+        "description": "Assign tasks and schedule meetings."
+      },
+      "analytics": {
+        "title": "Analytics",
+        "description": "Business intelligence based on real data."
+      }
+    }
+  },
+  "customers": {
+    "title": "Customers",
+    "newCustomer": "New Customer",
+    "editCustomer": "Edit Customer",
+    "name": "Name",
+    "phone": "Phone",
+    "email": "Email",
+    "status": "Status",
+    "source": "Source",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "sourcePlaceholder": "Instagram, Telegram...",
+    "jobTitle": "Job Title",
+    "address": "Address",
+    "notes": "Notes",
+    "actions": "Actions",
+    "statusNew": "New",
+    "statusActive": "Active",
+    "statusReturning": "Returning",
+    "statusInactive": "Inactive",
+    "statusArchived": "Archived",
+    "allStatuses": "All Statuses",
+    "searchPlaceholder": "Search...",
+    "contactInfo": "Contact Information",
+    "additional": "Additional",
+    "createdAt": "Created",
+    "noData": "No data",
+    "confirmArchive": "Confirm archive?",
+    "archived": "Archived",
+    "created": "Customer created",
+    "updated": "Customer updated",
+    "notFound": "Customer not found",
+    "validationFirstName": "First name is required",
+    "validationEmail": "Invalid email",
+    "validationPhone": "Invalid phone"
+  },
+  "companies": {
+    "title": "Companies",
+    "newCompany": "New Company",
+    "editCompany": "Edit Company",
+    "name": "Name",
+    "industry": "Industry",
+    "size": "Size",
+    "phone": "Phone",
+    "email": "Email",
+    "website": "Website",
+    "address": "Address",
+    "description": "Description",
+    "actions": "Actions",
+    "searchPlaceholder": "Search...",
+    "noData": "No data",
+    "confirmArchive": "Confirm archive?",
+    "archived": "Archived",
+    "created": "Company created",
+    "updated": "Company updated",
+    "notFound": "Company not found",
+    "validationName": "Name is required",
+    "validationEmail": "Invalid email",
+    "validationPhone": "Invalid phone",
+    "validationWebsite": "Invalid website format"
+  }
+}

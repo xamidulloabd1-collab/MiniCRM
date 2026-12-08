@@ -1,0 +1,158 @@
+{
+  "common": {
+    "appName": "MiniCRM",
+    "slogan": "Ваш бизнес под контролем.",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "create": "Создать",
+    "search": "Поиск",
+    "filter": "Фильтр",
+    "export": "Экспорт",
+    "import": "Импорт",
+    "loading": "Загрузка...",
+    "noData": "Нет данных",
+    "actions": "Действия"
+  },
+  "nav": {
+    "dashboard": "Главная",
+    "customers": "Клиенты",
+    "companies": "Компании",
+    "leads": "Лиды",
+    "deals": "Сделки",
+    "pipeline": "Воронка продаж",
+    "orders": "Заказы",
+    "products": "Товары",
+    "services": "Услуги",
+    "tasks": "Задачи",
+    "calendar": "Календарь",
+    "team": "Сотрудники",
+    "communications": "История общения",
+    "activity": "Активность",
+    "analytics": "Аналитика",
+    "reports": "Отчёты",
+    "settings": "Настройки",
+    "notifications": "Уведомления"
+  },
+  "dashboard": {
+    "title": "Главная",
+    "totalCustomers": "Всего клиентов",
+    "newCustomers": "Новые клиенты",
+    "activeLeads": "Активные лиды",
+    "qualifiedLeads": "Квалифицированные лиды",
+    "openDeals": "Открытые сделки",
+    "wonDeals": "Выигранные сделки",
+    "lostDeals": "Проигранные сделки",
+    "pipelineValue": "Стоимость воронки",
+    "weightedPipeline": "Взвешенная стоимость",
+    "completedRevenue": "Завершённые заказы",
+    "recordedPayments": "Записанные платежи",
+    "outstanding": "Задолженность",
+    "pendingOrders": "Ожидающие заказы",
+    "overdueTasks": "Просроченные задачи",
+    "upcomingMeetings": "Предстоящие встречи",
+    "recentActivity": "Последняя активность",
+    "quickActions": "Быстрые действия"
+  },
+  "auth": {
+    "getStarted": "Начать бесплатно",
+    "viewDemo": "Смотреть демо"
+  },
+  "landing": {
+    "heroTitle": "Управляйте бизнесом с одной платформы.",
+    "heroDescription": "Объедините клиентов, продажи, заказы и команду в современной CRM-системе.",
+    "getStarted": "Начать бесплатно",
+    "viewDemo": "Смотреть демо",
+    "pricing": "Цены",
+    "featuresTitle": "Всё в одном месте",
+    "footer": "Все права защищены.",
+    "features": {
+      "customers": {
+        "title": "Управление клиентами",
+        "description": "Управляйте данными клиентов, историей общения и сегментами."
+      },
+      "leads": {
+        "title": "Управление лидами",
+        "description": "Фиксируйте потенциальных клиентов и конвертируйте их в сделки."
+      },
+      "pipeline": {
+        "title": "Воронка продаж",
+        "description": "Визуальный процесс продаж в стиле Kanban."
+      },
+      "orders": {
+        "title": "Заказы",
+        "description": "Создавайте заказы, записывайте платежи, отслеживайте задолженность."
+      },
+      "tasks": {
+        "title": "Задачи и календарь",
+        "description": "Назначайте задачи и планируйте встречи."
+      },
+      "analytics": {
+        "title": "Аналитика",
+        "description": "Бизнес-анализ на основе реальных данных."
+      }
+    }
+  },
+  "customers": {
+    "title": "Клиенты",
+    "newCustomer": "Новый клиент",
+    "editCustomer": "Редактировать клиента",
+    "name": "Имя",
+    "phone": "Телефон",
+    "email": "Email",
+    "status": "Статус",
+    "source": "Источник",
+    "firstName": "Имя",
+    "lastName": "Фамилия",
+    "sourcePlaceholder": "Instagram, Telegram...",
+    "jobTitle": "Должность",
+    "address": "Адрес",
+    "notes": "Заметки",
+    "actions": "Действия",
+    "statusNew": "Новый",
+    "statusActive": "Активный",
+    "statusReturning": "Вернувшийся",
+    "statusInactive": "Неактивный",
+    "statusArchived": "Архивный",
+    "allStatuses": "Все статусы",
+    "searchPlaceholder": "Поиск...",
+    "contactInfo": "Контактная информация",
+    "additional": "Дополнительно",
+    "createdAt": "Создан",
+    "noData": "Нет данных",
+    "confirmArchive": "Подтвердите архивацию?",
+    "archived": "Архивирован",
+    "created": "Клиент создан",
+    "updated": "Клиент обновлён",
+    "notFound": "Клиент не найден",
+    "validationFirstName": "Имя обязательно",
+    "validationEmail": "Неверный email",
+    "validationPhone": "Неверный телефон"
+  },
+  "companies": {
+    "title": "Компании",
+    "newCompany": "Новая компания",
+    "editCompany": "Редактировать компанию",
+    "name": "Название",
+    "industry": "Отрасль",
+    "size": "Размер",
+    "phone": "Телефон",
+    "email": "Email",
+    "website": "Сайт",
+    "address": "Адрес",
+    "description": "Описание",
+    "actions": "Действия",
+    "searchPlaceholder": "Поиск...",
+    "noData": "Нет данных",
+    "confirmArchive": "Подтвердите архивацию?",
+    "archived": "Архивирована",
+    "created": "Компания создана",
+    "updated": "Компания обновлена",
+    "notFound": "Компания не найдена",
+    "validationName": "Название обязательно",
+    "validationEmail": "Неверный email",
+    "validationPhone": "Неверный телефон",
+    "validationWebsite": "Неверный формат сайта"
+  }
+}
